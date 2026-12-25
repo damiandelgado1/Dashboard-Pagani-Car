@@ -2,25 +2,26 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'home/css/estilos.css' %}">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Nuevo Auto </title>
 
-<h3 class="create-car"> NUEVO AUTO A LA VENTA </h3>
+<h1 class="new-car"> NUEVO AUTO A LA VENTA </h1>
 
-<form action="" method="POST" enctype="multipart/form-data">
+<form action="" method="POST" enctype="multipart/form-data" class="car-create">
     {% csrf_token %}
     {{ form.errors }}
 
     <h3 class="car-data"> INFORMACION GENERAL </h3>
-    <div class="car-create">
-        <label for="{{ form.brand.id_for_label }}"> MARCA </label> <br>
+    <div class="create-car">
+        <label for="{{ form.brand.id_for_label }}"> Marca del Auto </label> <br>
         <div class="input-car">
             {{ form.brand }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.photo.id_for_label }}"> FOTO DEL AUTO </label> <br>
+    <div class="create-car">
+        <label for="{{ form.photo.id_for_label }}"> Foto del Auto </label> <br>
         <div class="input-car">
             {{ form.photo }}
         </div>
@@ -28,39 +29,39 @@
     <br>
 
     <div class="car-create">
-        <label for="{{ form.photo_interior.id_for_label }}"> FOTOS DEL INTERIOR </label> <br>
+        <label for="{{ form.photo_interior.id_for_label }}"> Fotos del Interior </label> <br>
         <div class="input-car">
             {{ form.photo_interior }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.model.id_for_label }}"> MODELO </label> <br>
+    <div class="create-car">
+        <label for="{{ form.model.id_for_label }}"> Modelo del Auto </label> <br>
         <div class="input-car">
             {{ form.model }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.preview.id_for_label }}"> PREVIEW </label> <br>
+    <div class="create-car">
+        <label for="{{ form.preview.id_for_label }}"> Preview </label> <br>
         <div class="input-car">
             {{ form.preview }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.description.id_for_label }}"> DESCRIPCION </label> <br>
+    <div class="create-car">
+        <label for="{{ form.description.id_for_label }}"> Descripcion </label> <br>
         <div class="input-car">
             {{ form.description }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+    <div class="create-car">
+        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
         <div class="input-car">
             {{ form.price }}
         </div>
@@ -68,42 +69,42 @@
     <br>
 
     <h3 class="car-data"> DISEÑO </h3>
-    <div class="car-create">
-        <label for="{{ form.external_color.id_for_label }}"> COLOR EXTERIOR </label> <br>
+    <div class="create-car">
+        <label for="{{ form.external_color.id_for_label }}"> Color Exterior </label> <br>
         <div class="input-car">
             {{ form.external_color }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.internal_color.id_for_label }}"> COLOR INTERIOR </label> <br>
+    <div class="create-car">
+        <label for="{{ form.internal_color.id_for_label }}"> Color Interior </label> <br>
         <div class="input-car">
             {{ form.internal_color }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.tires.id_for_label }}"> LLANTAS </label> <br>
+    <div class="create-car">
+        <label for="{{ form.tires.id_for_label }}"> Llantas </label> <br>
         <div class="input-car">
             {{ form.tires }}
         </div>
     </div>
     <br>
 
-    <h3 class="car-data"> RENDIMIENTO </h3>
+    <h3 class="car-data"> Rendimiento </h3>
 
-    <div class="car-create">
-        <label for="{{ form.max_speed.id_for_label }}"> VELOCIDAD MAX. </label> <br>
+    <div class="create-car">
+        <label for="{{ form.max_speed.id_for_label }}"> Velocidad Max. </label> <br>
         <div class="input-car">
             {{ form.max_speed }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.tire.id_for_label }}"> NEUMATICOS </label> <br>
+    <div class="create-car">
+        <label for="{{ form.tire.id_for_label }}"> Neumaticos </label> <br>
         <div class="input-car">
             {{ form.tire }}
         </div>
@@ -111,28 +112,28 @@
     <br>
 
     <h3 class="car-data"> INVENTARIO </h3>
-    <div class="car-create">
-        <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
+    <div class="create-car">
+        <label for="{{ form.stock.id_for_label }}"> Stock </label> <br>
         <div class="input-car">
             {{ form.stock }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.availability.id_for_label }}"> DISPONIBILIDAD </label> <br>
+    <div class="create-car">
+        <label for="{{ form.availability.id_for_label }}"> Disponibilidad del Auto </label> <br>
         <div class="input-car">
             {{ form.availability }}
         </div>
     </div>
     <br>
 
-    <div class="car-create">
-        <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+    <div class="create-car">
+        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
         <div class="input-car">
             {{ form.price }}
         </div>
     </div>
 
-    <button type="submit" class="car-new"> CREAR AUTO A LA VENTA </button>
+    <button type="submit" class="create"> CREAR AUTO A LA VENTA </button>
 </form>

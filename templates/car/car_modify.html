@@ -2,39 +2,40 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'home/css/estilos.css' %}">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Modificar Auto {{ car.brand }} {{ car.model }} </title>
 
-<h3 class="modify-car"> MODIFICAR AUTO {{ car.brand }} {{ car.model }} </h3>
+<h1 class="update-car"> MODIFICAR AUTO {{ car.brand }} {{ car.model }} </h1>
 
 <form action="" method="POST" class="car-modify">
     {% csrf_token %}
 
-    <div>
-        <label for="{{ form.external_color.id_for_label }}"> COLOR EXTERNO </label> <br>
+    <div class="modify-car">
+        <label for="{{ form.external_color.id_for_label }}"> Color Externo </label> <br>
         {{ form.external_color }}
     </div>
     <br>
 
-    <div>
-        <label for="{{ form.internal_color.id_for_label }}"> COLOR INTERNO </label> <br>
+    <div class="modify-car">
+        <label for="{{ form.internal_color.id_for_label }}"> Color Interno </label> <br>
         {{ form.internal_color }}
     </div>
     <br>
 
-    <div>
-        <label for="{{ form.stock.id_for_label }}"> STOCK </label> <br>
+    <div class="modify-car">
+        <label for="{{ form.stock.id_for_label }}"> Stock </label> <br>
         {{ form.stock }}
     </div>
     <br>
 
-    <div>
-        <label for="{{ form.availability.id_for_label }}"> DISPONIBILIDAD </label> <br>
+    <div class="modify-car">
+        <label for="{{ form.availability.id_for_label }}"> Disponibilidad del Auto </label> <br>
         {{ form.availability }}
     </div>
     <br>
 
-    <div>
-        <label for="{{ form.price.id_for_label }}"> PRECIO </label> <br>
+    <div class="modify-car">
+        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
         {{ form.price }}
     </div>
     <br>

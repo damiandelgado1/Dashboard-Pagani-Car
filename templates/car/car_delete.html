@@ -2,11 +2,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'home/css/estilos.css' %}">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Eliminar Auto {{ car.brand }} {{ car.model }} </title>
 
-<h3 class="car-delete"> ELIMINAR AUTO {{ car.brand }} {{ car.model }} </h3>
+<h1 class="remove-car"> ELIMINAR AUTO {{ car.brand }} {{ car.model }} </h1>
 
-<form method="POST" action="" class="delete-car">
+<form method="POST" action="" class="car-delete">
     {% csrf_token %}
     {{ form }}
     <button type="submit" class="delete"> ELIMINAR AUTO </button>

@@ -6,28 +6,33 @@
     <meta name="viewport" content="width=device-width, initial=scale=1.0">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="{% static 'home/css/estilos.css' %}">
-    <title> DASHBOARD AUTOS PAGANI </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nata+Sans:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <title> Dashboard Pagani </title>
 </head>
 <body>
     <header>
-        <h1 class="name-car"> PAGANI </h1>
+        {% include '_includes/header.html' %}
+
+        <!-- Show car availiability and Filter -->
+        <!-- Here implement JavaScript features-->
+        
+        <!-- Button to Create car -->
+        <nav>
+            <div>
+                <input type="text" placeholder="BUSCAR AUTO" class="search-car">
+            </div>
+            
+            <a href="{% url 'car:create_car' %}" class="car-new"> NUEVO AUTO A LA VENTA </a>
+        </nav>
     </header>
     <br>
 
-    <!-- Show car availiability and Filter -->
-    <!-- Here implement JavaScript features-->
-
-    <!-- Button to Create car -->
-    <nav>
-        <a href="{% url 'car:create_car' %}" class="create"> NUEVO AUTO A LA VENTA </a>
-    </nav>
-    <br>
-
     <!-- Display all car availability in the Shop -->
-    <section>
+    <main>
         {% include 'car/list_car.html' %}
-    </section>
+    </main>
 </body>
 </html>

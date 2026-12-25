@@ -2,66 +2,48 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="{% static 'home/css/estilos.css' %}">
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+<title> Informacion del Auto {{ car.brand }} {{ car.model }} </title>
 
-<article>
-    <h3> {{ car.brand }} {{ car.model }} </h3>
-    <img src="{{ car.photo.url }}" width="300">
-    <p class="description-car"> {{ car.description }} </p>
+<nav class="back-home">
+    <a href="{% url 'dashboard' %}" class="back"> Volver al Dashboard </a>
+</nav>
+
+<article class="information-car">
+    <h1 class="car-name"> {{ car.brand }} {{ car.model }} </h1>
     <br>
-    <img src="{{ car.photo_interior.url }}" width="300">
+    <img src="{% static 'car.photo' %}" width="300" class="photo-car">
+    <br>
+    <div class="car-description">
+        <h2 class="description-car"> DESCRIPCION </h2>
+        <p class="description"> {{ car.description }} </p>
+    </div>
+    <img src="{{ car.photo_interior }}" width="300" class="photo-car">
     <br>
 
-    <a href="{% url 'car:modify_car' car.pk %}" class="manage-car"> MODIFICAR AUTO </a>
-    <a href="{% url 'car:delete_car' car.pk %}" class="manage-car"> ELIMINAR AUTO </a>
-    <br><br><br>
+    <div class="car-specification">
+        <h2 class="specification-car"> ESPECIFICACIONES </h2>
+        <p class="specification"> Marca {{ car.brand }} </p>
+        <p class="specification"> Modelo {{ car.model }} </p>
+        <p class="specification"> Color Externo {{ car.external_color }} Color Interior </p>
+        <p class="specification"> Color Interno {{ car.internal_color }} </p>
+        <p class="specification"> Motor {{ car.motor }} </p>
+        <p class="specification"> Dimensiones {{ car.dimenssion }} </p>
+        <p class="specification"> Peso {{ car.weight }} </p>
+        <p class="specification"> Velocidad Maxima {{ car.max_speed }} </p>
+        <p class="specification"> Litros de Consumo {{ car.tire }} </p>
+        <p class="specification"> Color Externo {{ car.external_color }} </p>
+        <p class="specification"> Color Interno {{ car.internal_color }} </p>
+        <p class="specification"> Stock {{ car.stock }} </p>
+        <p class="specification"> Disponibilidad {{ car.availability }} </p>
+    </div>
 
-    <h3 class="specification"> ESPECIFICACIONES </h3>
-
-    <table class="specification-car">
-        <tr>
-            <td > Marca </td>
-            <td > {{ car.brand }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Modelo </td>
-            <td class="car-specification"> {{ car.model }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Color Exterior </td>
-            <td class="car-specification"> {{ car.external_color }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Color Interior </td>
-            <td class="car-specification"> {{ car.internal_color }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Motor </td>
-            <td class="car-specification"> {{ car.motor }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Dimension </td>
-            <td class="car-specification"> {{ car.dimmenssion }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Consumo </td>
-            <td class="car-specification"> {{ car.consumtion }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Stock </td>
-            <td class="car-specification"> {{ car.stock }} </td>
-        </tr>
-        <tr>
-            <td class="car-specification"> Disponibilidad </td>
-            <td class="car-specification"> {{ car.availability }} </td>
-        </tr>
-    </table>
-
-    <p> Precio <br>
+    <p class="price-car"> Precio <br>
         {{ car.price }}
     </p>
+    
+    <nav class="manage-car">
+        <a href="{% url 'car:modify_car' car.pk %}" class="car-update"> MODIFICAR AUTO </a>
+        <a href="{% url 'car:delete_car' car.pk %}" class="car-remove"> ELIMINAR AUTO </a>
+    </nav>
 </article>
-
-<nav>
-    <a href="{% url 'dashboard' %}" class="return"> VOLVER AL DASHBOARD</a>
-</nav>

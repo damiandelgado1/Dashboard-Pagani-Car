@@ -1,4 +1,4 @@
-#!/home/chumi/dashboard-pagani-car/Dashboard-Pagani-Car/env/bin/python3
+#!/home/damian/dashboard-pagani-car/Dashboard-Pagani-Car/env/bin/python3
 # -*- coding: utf-8 -*-
 import re
 import sys
