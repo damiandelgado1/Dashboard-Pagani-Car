@@ -33,6 +33,7 @@ class CreateCar(CreateView):
         "weight",
         "max_speed",
         "tire",
+        "tires",
         "external_color",
         "internal_color",
         "stock",

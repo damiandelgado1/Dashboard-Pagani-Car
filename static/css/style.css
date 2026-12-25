@@ -39,10 +39,25 @@ body {
 home/home.html
 ================================================== */
 
-.search-car {
-    max-width: 500px;
+.car-search {
+    box-sizing: border-box;
+    margin: 0 auto;
+    max-width: 700px;
+    padding: 20px;
     width: 100%;
-    height: 25px;
+}
+
+@media (max-width: 350px) {
+    .car-search {
+        max-width: 350px;
+        width: 100%;
+    }
+}
+
+.search-car {
+    max-width: 700px;
+    width: 100%;
+    height: 30px;
 }
 
 .car-new {
@@ -51,6 +66,7 @@ home/home.html
     color: white;
     font-family: Nata Sans;
     font-size: 20px;
+    padding: 10px;
     text-decoration: none;
 }
 
@@ -64,32 +80,41 @@ car/list_car.html
 ================================================== */
 
 .cars {
+    box-sizing: border-box;
     display: flex;
     flex-direction: column;
     gap: 30px;
-    padding: 20px;
-    max-width: 700px;
+    margin: 0 auto;
+    max-width: 950px;
     width: 100%;
+    padding: 20px;
 }
 
 .car {
+    box-sizing: border-box;
     border: 2px solid #3A3A3A;
     background-color: #212121;
-    height: 270px;
-    transition: transform 2s ease-in-out;
+    min-height: 270px;
+    padding: 20px;
+    transition: transform 0.3s ease-in-out;
 }
 
 .car:hover {
     box-shadow: 0px 0px 20px #3A3A3A;
-    transform: scale(1.07);
+    transform: scale(1.007);
 }
 
-.car-photo {
-    position: relative;
+@media (max-width: 450px) {
+    .car {
+        max-width: 450px;
+        width: 450;
+        height: 600px;
+    }
 }
 
 .car-information {
-    margin-left: 350px;
+    margin-left: auto;
+    max-width: 350px;
     text-align: left;
 }
 
@@ -99,6 +124,7 @@ car/list_car.html
     color: white;
     font-family: Nata Sans;
     font-size: 16px;
+    margin-left: auto;
     padding: 10px;
     text-decoration: none;
 }
@@ -121,35 +147,43 @@ car/detail_car.html
 
 .photo-car {
     margin: 0 auto;
-}
-
-.car-description {
-    font-size: 16px;
-    text-align: left;
+    margin-top: 30px;
+    margin-bottom: 30px;
 }
 
 .description-car {
     font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    text-align: left;
+}
+
+.car-description {
+    font-size: 18px;
+    text-align: left;
 }
 
 .specification-car {
     font-size: 20px;
+    margin-top: 30px;
+    margin-bottom: 30px;
     text-align: left;
 }
 
 .specification {
     border-bottom: 1px solid white;
-    font-size: 16px;
+    font-size: 18px;
     text-align: left;
 }
 
 .specification:last-child {
     border-bottom: none;
-    font-size: 16px;
+    font-size: 18px;
     text-align: left;
 }
 
 .price-car {
+    font-size: 18px;
     margin: 30px;
     text-align: center;
 }
@@ -174,6 +208,11 @@ car/detail_car.html
     text-decoration: none;
 }
 
+.car-update:hover {
+    background-color: white;
+    color: black;
+}
+
 .car-remove {
     background-color: black;
     color: white;
@@ -181,6 +220,11 @@ car/detail_car.html
     font-family: Nata Sans;
     padding: 10px;
     text-decoration: none;
+}
+
+.car-remove:hover {
+    background-color: white;
+    color: black;
 }
 
 /* ==================================================
@@ -195,90 +239,102 @@ car/create_car.html
 
 .car-create {
     margin: 0 auto;
-    max-width: 450px;
+    max-width: 420px;
     width: 100%;
+    padding: 20px;
     text-align: left;
+}
+
+.car-data {
+    background-color: #3A3A3A;
+    color: white;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.create {
+    background-color: #090909;
+    border: none;
+    color: white;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 50px;
+    padding: 10px;
+}
+
+.create:hover {
+    background-color: white;
+    color: #090909;
 }
 
 /* ==================================================
 car/modify_car.html
 ================================================== */
 
-/* ==================================================
-car/delete_car.html
-================================================== */
-
-/* ==================================================
-create_car.html - Creación de Auto
-================================================== */
-
-.create-car {
-    margin: 70px;
-}
-
-.car-create {
-    margin-left: 500px;
-    text-align: left;
-}
-
-.car-data {
+.update-car {
+    font-size: 24px;
+    margin: 30px;
     text-align: center;
 }
 
-.car-new {
-    background-color: #000000;
-    border: 2px solid #212121;
-    color: white;
-    font-family: "Archivo Black";
-    font-size: 16px;
-    margin: 50px;
-    padding: 10px;
-}
-
-.car-new:hover {
-    background-color: white;
-    color: black;
-}
-
-/* ==================================================
-modify_car.html - Modificación del Auto
-================================================== */
-
-.modify-car {
-    margin: 50px;
-}
-
 .car-modify {
-    margin-left: 575px;
+    margin: 0 auto;
+    max-width: 420px;
+    width: 100%;
+    padding: 20px;
     text-align: left;
 }
 
-.modify {
-    background-color: #000000;
-    border: 2px solid #212121;
+.modifiy-car {
+    background-color: #3A3A3A;
     color: white;
-    font-family: "Archivo Black";
-    font-size: 16px;
-    margin-top: 30px;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.modify {
+    background-color: #090909;
+    border: none;
+    color: white;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 50px;
     padding: 10px;
 }
 
 .modify:hover {
     background-color: white;
-    color: black;
+    color: #090909;
 }
 
 /* ==================================================
-delete_car.html - Eliminación de Auto
+car/delete_car.html
 ================================================== */
 
+.remove-car {
+    font-size: 24px;
+    margin: 30px;
+    text-align: center;
+}
+
+.car-delete {
+    margin: 0 auto;
+    max-width: 420px;
+    width: 100%;
+    padding: 10px;
+    text-align: left;
+}
+
 .delete {
-    background-color: #000000;
-    border: 2px solid #212121;
+    background-color: #090909;
+    border: none;
     color: white;
-    font-family: "Archivo Black";
-    font-size: 16px;
-    margin-top: 30px;
+    font-size: 20px;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 50px;
     padding: 10px;
 }
 

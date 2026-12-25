@@ -9,36 +9,39 @@
 
 <form action="" method="POST" class="car-modify">
     {% csrf_token %}
-
-    <div class="modify-car">
+    
+    <h2 class="car-data"> INFORMACION GENERAL </h2>
+    <div>
+        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
+        {{ form.price }}
+    </div>
+    <br>
+    
+    <h2 class="car-data"> DISEÑO </h2>
+    <div>
         <label for="{{ form.external_color.id_for_label }}"> Color Externo </label> <br>
         {{ form.external_color }}
     </div>
     <br>
 
-    <div class="modify-car">
+    <div>
         <label for="{{ form.internal_color.id_for_label }}"> Color Interno </label> <br>
         {{ form.internal_color }}
     </div>
     <br>
 
-    <div class="modify-car">
+    <h2 class="car-data"> INVENTARIO </h2>
+    <div>
         <label for="{{ form.stock.id_for_label }}"> Stock </label> <br>
         {{ form.stock }}
     </div>
     <br>
 
-    <div class="modify-car">
+    <div>
         <label for="{{ form.availability.id_for_label }}"> Disponibilidad del Auto </label> <br>
         {{ form.availability }}
     </div>
     <br>
-
-    <div class="modify-car">
-        <label for="{{ form.price.id_for_label }}"> Precio </label> <br>
-        {{ form.price }}
-    </div>
-    <br>
-
+    
     <button type="submit" class="modify"> MODIFICAR AUTO </button>
 </form>

@@ -14,13 +14,13 @@
     <br>
     <img src="{% static 'car.photo' %}" width="300" class="photo-car">
     <br>
-    <div class="car-description">
+    <div>
         <h2 class="description-car"> DESCRIPCION </h2>
-        <p class="description"> {{ car.description }} </p>
+        <p class="car-description"> {{ car.description }} </p>
     </div>
     <img src="{{ car.photo_interior }}" width="300" class="photo-car">
     <br>
-
+    
     <div class="car-specification">
         <h2 class="specification-car"> ESPECIFICACIONES </h2>
         <p class="specification"> Marca {{ car.brand }} </p>
