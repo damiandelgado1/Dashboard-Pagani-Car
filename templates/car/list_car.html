@@ -9,8 +9,7 @@
     <!-- Show all Car -->
     {% for car in cars %}
         <article class="car">
-            <img src="{% static 'car.photo' %}" width="300" class="car-photo">
-            <h3 class="car-information"> {{ car.brand }} {{ car.model }} </h3>
+            <h2 class="car-information"> {{ car.brand }} {{ car.model }} </h2>
             <p class="car-information"> {{ car.preview }} </p>
             <p class="car-information"> Stock: {{ car.stock }} </p>
             <p class="car-information"> Estado: {{ car.availability }} </p>
